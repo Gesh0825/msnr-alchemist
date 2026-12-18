@@ -1,10 +1,10 @@
 {
  "symbol": "XAU/USD",
- "price": 3655.44,
- "bar_time": "2026-12-18 19:30:00",
- "bar_age_min": 19.3,
- "market_closed": false,
- "generated": "2026-12-18 19:49:20Z",
+ "price": 3647.97,
+ "bar_time": "2026-12-18 20:30:00",
+ "bar_age_min": 175.7,
+ "market_closed": true,
+ "generated": "2026-12-18 23:25:43Z",
  "setups": [
   {
    "side": "SELL",
@@ -93,97 +93,97 @@
    "price": 3672.95,
    "kind": "OCL 1H",
    "side": "resistance",
-   "dist": 17.51
+   "dist": 24.98
   },
   {
    "price": 3665.83,
    "kind": "OCL 1H",
    "side": "resistance",
-   "dist": 10.39
-  },
-  {
-   "price": 3657.97,
-   "kind": "SBR",
-   "side": "resistance",
-   "dist": 2.53
+   "dist": 17.86
   },
   {
    "price": 3656.9,
    "kind": "SBR",
    "side": "resistance",
-   "dist": 1.46
+   "dist": 8.93
+  },
+  {
+   "price": 3656.59,
+   "kind": "SBR",
+   "side": "resistance",
+   "dist": 8.62
   },
   {
    "price": 3656.27,
    "kind": "SBR",
    "side": "resistance",
-   "dist": 0.83
+   "dist": 8.3
   },
   {
    "price": 3655.95,
    "kind": "SBR",
    "side": "resistance",
-   "dist": 0.51
+   "dist": 7.98
   },
   {
    "price": 3655.74,
    "kind": "SBR",
    "side": "resistance",
-   "dist": 0.3
+   "dist": 7.77
   },
   {
    "price": 3655.06,
    "kind": "SBR",
    "side": "resistance",
-   "dist": -0.38
+   "dist": 7.09
   },
   {
    "price": 3655.06,
    "kind": "OCL 1H",
    "side": "support",
-   "dist": -0.38
+   "dist": 7.09
   },
   {
    "price": 3653.32,
    "kind": "RBS",
    "side": "support",
-   "dist": -2.12
+   "dist": 5.35
   },
   {
    "price": 3651.92,
    "kind": "RBS",
    "side": "support",
-   "dist": -3.52
+   "dist": 3.95
   },
   {
    "price": 3651.9,
    "kind": "RBS",
    "side": "support",
-   "dist": -3.54
+   "dist": 3.93
   },
   {
    "price": 3651.85,
    "kind": "RBS",
    "side": "support",
-   "dist": -3.59
+   "dist": 3.88
   },
   {
    "price": 3651.85,
    "kind": "OCL 1H",
    "side": "support",
-   "dist": -3.59
+   "dist": 3.88
   },
   {
    "price": 3651.59,
    "kind": "RBS",
    "side": "support",
-   "dist": -3.85
+   "dist": 3.62
   },
   {
    "price": 3649.18,
    "kind": "RBS",
    "side": "support",
-   "dist": -6.26
+   "dist": 1.21
   }
  ],
  "params": {
