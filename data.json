@@ -2,9 +2,9 @@
  "symbol": "XAU/USD",
  "price": 3647.97,
  "bar_time": "2026-12-18 20:30:00",
- "bar_age_min": 175.7,
+ "bar_age_min": 359.9,
  "market_closed": true,
- "generated": "2026-12-18 23:25:43Z",
+ "generated": "2026-12-19 02:29:55Z",
  "setups": [
   {
    "side": "SELL",
