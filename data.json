@@ -1,41 +1,11 @@
 {
  "symbol": "XAU/USD",
- "price": 3636.92,
- "bar_time": "2026-12-24 20:30:00",
- "bar_age_min": 19.1,
+ "price": 3639.69,
+ "bar_time": "2026-12-25 00:45:00",
+ "bar_age_min": 23.0,
  "market_closed": false,
- "generated": "2026-12-24 20:49:06Z",
+ "generated": "2026-12-25 01:07:57Z",
  "setups": [
-  {
-   "side": "SELL",
-   "type": "SBR retest at H1 OCL",
-   "entry": 3647.58,
-   "sl": 3650.58,
-   "tp": 3641.58,
-   "lots": 0.33,
-   "time": "2026-12-24 11:45:00",
-   "dist_at_arm": 4.94
-  },
-  {
-   "side": "SELL",
-   "type": "SBR retest at H1 OCL",
-   "entry": 3643.05,
-   "sl": 3646.05,
-   "tp": 3637.05,
-   "lots": 0.33,
-   "time": "2026-12-24 14:15:00",
-   "dist_at_arm": 6.9
-  },
-  {
-   "side": "SELL",
-   "type": "SBR retest at H1 OCL",
-   "entry": 3642.64,
-   "sl": 3645.64,
-   "tp": 3636.64,
-   "lots": 0.33,
-   "time": "2026-12-24 14:15:00",
-   "dist_at_arm": 6.49
-  },
   {
    "side": "BUY",
    "type": "RBS retest at H1 OCL",
@@ -85,105 +55,135 @@
    "lots": 0.33,
    "time": "2026-12-24 18:00:00",
    "dist_at_arm": 1.07
+  },
+  {
+   "side": "BUY",
+   "type": "RBS retest at H1 OCL",
+   "entry": 3596.25,
+   "sl": 3593.25,
+   "tp": 3602.25,
+   "lots": 0.33,
+   "time": "2026-12-24 21:00:00",
+   "dist_at_arm": 40.64
+  },
+  {
+   "side": "BUY",
+   "type": "RBS retest at H1 OCL",
+   "entry": 3621.72,
+   "sl": 3618.72,
+   "tp": 3627.72,
+   "lots": 0.33,
+   "time": "2026-12-24 21:45:00",
+   "dist_at_arm": 14.44
+  },
+  {
+   "side": "BUY",
+   "type": "RBS retest at H1 OCL",
+   "entry": 3599.01,
+   "sl": 3596.01,
+   "tp": 3605.01,
+   "lots": 0.33,
+   "time": "2026-12-24 22:00:00",
+   "dist_at_arm": 37.85
   }
  ],
  "new": [],
  "levels": [
   {
-   "price": 3647.58,
-   "kind": "OCL 1H",
+   "price": 3647.22,
+   "kind": "SBR",
    "side": "resistance",
-   "dist": 10.66
+   "dist": 7.53
+  },
+  {
+   "price": 3646.64,
+   "kind": "SBR",
+   "side": "resistance",
+   "dist": 6.95
+  },
+  {
+   "price": 3645.36,
+   "kind": "SBR",
+   "side": "resistance",
+   "dist": 5.67
+  },
+  {
+   "price": 3644.44,
+   "kind": "SBR",
+   "side": "resistance",
+   "dist": 4.75
   },
   {
    "price": 3642.64,
    "kind": "OCL 1H",
    "side": "resistance",
-   "dist": 5.72
+   "dist": 2.95
   },
   {
    "price": 3642.15,
    "kind": "SBR",
    "side": "resistance",
-   "dist": 5.23
+   "dist": 2.46
   },
   {
    "price": 3639.65,
    "kind": "SBR",
    "side": "resistance",
-   "dist": 2.73
-  },
-  {
-   "price": 3639.25,
-   "kind": "SBR",
-   "side": "resistance",
-   "dist": 2.33
-  },
-  {
-   "price": 3638.46,
-   "kind": "SBR",
-   "side": "resistance",
-   "dist": 1.54
-  },
-  {
-   "price": 3638.3,
-   "kind": "SBR",
-   "side": "resistance",
-   "dist": 1.38
-  },
-  {
-   "price": 3637.15,
-   "kind": "SBR",
-   "side": "resistance",
-   "dist": 0.23
-  },
-  {
-   "price": 3637.01,
-   "kind": "RBS",
-   "side": "support",
-   "dist": 0.09
+   "dist": -0.04
   },
   {
    "price": 3636.97,
    "kind": "RBS",
    "side": "support",
-   "dist": 0.05
+   "dist": -2.72
   },
   {
-   "price": 3635.69,
+   "price": 3636.96,
    "kind": "RBS",
    "side": "support",
-   "dist": -1.23
+   "dist": -2.73
   },
   {
-   "price": 3635.05,
+   "price": 3636.95,
    "kind": "RBS",
    "side": "support",
-   "dist": -1.87
+   "dist": -2.74
   },
   {
-   "price": 3634.45,
+   "price": 3636.89,
    "kind": "RBS",
    "side": "support",
-   "dist": -2.47
+   "dist": -2.8
+  },
+  {
+   "price": 3636.88,
+   "kind": "OCL 1H",
+   "side": "resistance",
+   "dist": -2.81
+  },
+  {
+   "price": 3636.82,
+   "kind": "RBS",
+   "side": "support",
+   "dist": -2.87
+  },
+  {
+   "price": 3636.79,
+   "kind": "RBS",
+   "side": "support",
+   "dist": -2.9
   },
   {
    "price": 3633.83,
    "kind": "OCL 1H",
    "side": "resistance",
-   "dist": -3.09
-  },
-  {
-   "price": 3632.56,
-   "kind": "RBS",
-   "side": "support",
-   "dist": -4.36
+   "dist": -5.86
   },
   {
    "price": 3632.32,
    "kind": "OCL 1H",
    "side": "resistance",
-   "dist": -4.6
+   "dist": -7.37
   }
  ],
  "params": {
