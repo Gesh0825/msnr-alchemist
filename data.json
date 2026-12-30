@@ -1,21 +1,11 @@
 {
  "symbol": "XAU/USD",
- "price": 3551.6,
- "bar_time": "2026-12-30 02:15:00",
- "bar_age_min": 27.5,
+ "price": 3548.73,
+ "bar_time": "2026-12-30 09:30:00",
+ "bar_age_min": 25.7,
  "market_closed": false,
- "generated": "2026-12-30 02:42:29Z",
+ "generated": "2026-12-30 09:55:41Z",
  "setups": [
-  {
-   "side": "SELL",
-   "type": "SBR retest at H1 OCL",
-   "entry": 3600.01,
-   "sl": 3603.01,
-   "tp": 3594.01,
-   "lots": 0.33,
-   "time": "2026-12-29 11:15:00",
-   "dist_at_arm": 7.68
-  },
   {
    "side": "SELL",
    "type": "SBR retest at H1 OCL",
@@ -85,105 +75,115 @@
    "lots": 0.33,
    "time": "2026-12-30 01:15:00",
    "dist_at_arm": 8.51
+  },
+  {
+   "side": "BUY",
+   "type": "RBS retest at H1 OCL",
+   "entry": 3553.26,
+   "sl": 3550.26,
+   "tp": 3559.26,
+   "lots": 0.33,
+   "time": "2026-12-30 05:00:00",
+   "dist_at_arm": 10.72
   }
  ],
  "new": [],
  "levels": [
   {
-   "price": 3587.87,
-   "kind": "SBR",
-   "side": "resistance",
-   "dist": 36.27
+   "price": 3566.01,
+   "kind": "OCL 1H",
+   "side": "support",
+   "dist": 17.28
   },
   {
-   "price": 3587.58,
+   "price": 3554.39,
    "kind": "SBR",
    "side": "resistance",
-   "dist": 35.98
+   "dist": 5.66
   },
   {
-   "price": 3587.52,
+   "price": 3553.43,
    "kind": "SBR",
    "side": "resistance",
-   "dist": 35.92
+   "dist": 4.7
   },
   {
-   "price": 3586.34,
+   "price": 3553.3,
    "kind": "SBR",
    "side": "resistance",
-   "dist": 34.74
-  },
-  {
-   "price": 3585.56,
-   "kind": "SBR",
-   "side": "resistance",
-   "dist": 33.96
-  },
-  {
-   "price": 3560.51,
-   "kind": "SBR",
-   "side": "resistance",
-   "dist": 8.91
+   "dist": 4.57
   },
   {
    "price": 3553.26,
-   "kind": "RBS",
-   "side": "support",
-   "dist": 1.66
-  },
-  {
-   "price": 3552.82,
-   "kind": "RBS",
-   "side": "support",
-   "dist": 1.22
-  },
-  {
-   "price": 3552.82,
-   "kind": "OCL 1H",
+   "kind": "SBR",
    "side": "resistance",
-   "dist": 1.22
+   "dist": 4.53
+  },
+  {
+   "price": 3553.26,
+   "kind": "OCL 1H",
+   "side": "support",
+   "dist": 4.53
+  },
+  {
+   "price": 3552.82,
+   "kind": "SBR",
+   "side": "resistance",
+   "dist": 4.09
   },
   {
    "price": 3552.59,
-   "kind": "RBS",
-   "side": "support",
-   "dist": 0.99
-  },
-  {
-   "price": 3549.67,
-   "kind": "RBS",
-   "side": "support",
-   "dist": -1.93
-  },
-  {
-   "price": 3549.67,
-   "kind": "OCL 1H",
+   "kind": "SBR",
    "side": "resistance",
-   "dist": -1.93
+   "dist": 3.86
+  },
+  {
+   "price": 3550.16,
+   "kind": "RBS",
+   "side": "support",
+   "dist": 1.43
+  },
+  {
+   "price": 3549.67,
+   "kind": "RBS",
+   "side": "support",
+   "dist": 0.94
+  },
+  {
+   "price": 3549.55,
+   "kind": "RBS",
+   "side": "support",
+   "dist": 0.82
+  },
+  {
+   "price": 3548.97,
+   "kind": "RBS",
+   "side": "support",
+   "dist": 0.24
   },
   {
    "price": 3547.95,
    "kind": "RBS",
    "side": "support",
-   "dist": -3.65
+   "dist": -0.78
   },
   {
    "price": 3547.71,
    "kind": "OCL 1H",
    "side": "resistance",
-   "dist": -3.89
+   "dist": -1.02
   },
   {
    "price": 3546.05,
    "kind": "RBS",
    "side": "support",
-   "dist": -5.55
+   "dist": -2.68
   },
   {
    "price": 3542.38,
    "kind": "OCL 1H",
    "side": "resistance",
-   "dist": -9.22
+   "dist": -6.35
   }
  ],
  "params": {
