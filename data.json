@@ -1,10 +1,10 @@
 {
  "symbol": "XAU/USD",
  "price": 3575.87,
- "bar_time": "2027-01-01 15:45:00",
- "bar_age_min": 20.6,
- "market_closed": false,
- "generated": "2027-01-01 16:05:38Z",
+ "bar_time": "2027-01-01 20:30:00",
+ "bar_age_min": 106.0,
+ "market_closed": true,
+ "generated": "2027-01-01 22:16:00Z",
  "setups": [
   {
    "side": "BUY",
@@ -51,18 +51,6 @@
  "levels": [
   {
    "price": 3575.97,
-   "kind": "SBR",
-   "side": "resistance",
-   "dist": 0.1
-  },
-  {
-   "price": 3575.97,
-   "kind": "OCL 1H",
-   "side": "support",
-   "dist": 0.1
-  },
-  {
-   "price": 3575.97,
    "kind": "OCL 1H",
    "side": "support",
    "dist": 0.1
@@ -95,6 +83,18 @@
    "price": 3575.96,
    "kind": "SBR",
    "side": "resistance",
+   "dist": 0.09
+  },
+  {
+   "price": 3575.96,
+   "kind": "SBR",
+   "side": "resistance",
+   "dist": 0.09
+  },
+  {
+   "price": 3575.96,
+   "kind": "OCL 1H",
+   "side": "support",
    "dist": 0.09
   },
   {
@@ -110,10 +110,10 @@
    "dist": 0.08
   },
   {
-   "price": 3575.89,
+   "price": 3575.92,
    "kind": "RBS",
    "side": "support",
-   "dist": 0.02
+   "dist": 0.05
   },
   {
    "price": 3575.88,
@@ -140,10 +140,10 @@
    "dist": 0.01
   },
   {
-   "price": 3575.87,
+   "price": 3575.88,
    "kind": "RBS",
    "side": "support",
-   "dist": 0.0
+   "dist": 0.01
   }
  ],
  "params": {
